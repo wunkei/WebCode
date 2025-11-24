@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul p{
+            color:red;
+        }
+        ol>h2{
+            color:aqua;
+        }
+        h1+p{
+            color: blue;
+        }
+        h3~p{
+            color:blueviolet;
+        }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li>tryOne</li>
+        <p>tryTwo</p>
+        <ol>
+            <p>tryThree</p>
+        </ol>
+    </ul>
+    <ol>
+        <li>tryOne</li>
+        <h2>tryTwo</h2>
+        <ul>
+            <h2>tryThree</h2>
+        </ul>
+    </ol>
+    <p>tryTwo</p>
+    <h1>tryOne</h1>
+    <p>tryThree</p>
+    <p>tryFour</p>
+    <h3>Tryone</h3>
+    <p>TryTwo</p>
+    <h4>tryThree</h4>
+    <p>tryFour</p>
+    <ul>
+        <li><p>tryfift</p></li>
+    </ul>
+</body>
+</html>
